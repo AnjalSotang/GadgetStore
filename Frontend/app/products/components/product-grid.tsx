@@ -86,7 +86,10 @@ export default function ProductGrid({ products }: ProductGridProps) {
           className="group bg-card rounded-xl overflow-hidden border border-border hover:border-primary transition duration-300 hover:shadow-lg"
         >
           {/* Image */}
-          {/* <Link href={`/products/${product.id}`} className="block relative h-56 overflow-hidden bg-muted"> */}
+          {/* <Link href={`/products/${product.id}`} 
+          className="block relative h-56 overflow-hidden bg-muted"> */}
+             <div 
+          className="block relative h-56 overflow-hidden bg-muted">
             <img
               src={product.image}
               alt={product.name}
@@ -112,7 +115,7 @@ export default function ProductGrid({ products }: ProductGridProps) {
                 }`}
               />
             </button>
-          {/* </Link> */}
+          </div>
 
           {/* Content */}
           <div className="p-4 space-y-3">
